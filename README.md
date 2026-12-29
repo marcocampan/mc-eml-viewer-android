@@ -11,7 +11,7 @@ Realizzato da **Marco Campana** — [marcocampana.net](https://marcocampana.net)
 
 ## Download
 
-Scarica l'APK **`mc-eml-viewer-v0.1.0.apk`** dalla pagina [**Releases**](https://github.com/marcocampan/mc-eml-viewer-android/releases/latest).
+Scarica l'APK più recente (`mc-eml-viewer-v*.apk`) dalla pagina [**Releases**](https://github.com/marcocampan/mc-eml-viewer-android/releases/latest).
 
 1. Scarica l'APK sul tuo smartphone Android (Android 7.0 o successivo).
 2. Tocca il file per installarlo (consentendo l'installazione da origini sconosciute se richiesto).
